@@ -1,0 +1,20 @@
+# Compiled class files
+out/
+
+# Game data (generated at runtime)
+saves/
+scores/
+
+# IDE and editor files
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+*.swp
+*~
+
+# OS files
+Thumbs.db
+.DS_Store
